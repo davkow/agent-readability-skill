@@ -1,10 +1,6 @@
-# How `audit-agent-readability` Works (For Beginners to Agent Skills)
+# How `audit-agent-readability` works
 
-If you are new to `SKILL.md` files, think of one as a **reusable checklist or playbook** saved inside a project (`.agent/skills/<skill-name>/SKILL.md`). Instead of typing a long prompt from scratch every time you ask an AI to audit documentation—and hoping it remembers your rules—you save the workflow once in `SKILL.md`, and any compatible AI assistant can follow the exact same steps and safety rules on demand.
-
----
-
-## Why `audit-agent-readability` Was Created
+## Why `audit-agent-readability` was created
 
 Traditional documentation linters check spelling, grammar, and human readability. They miss structural patterns that break **AI agent retrieval**—when a RAG pipeline, vector database, or MCP server splits a Markdown page into small chunks by `##` and `###` headings and feeds an agent only *one* section at a time.
 
@@ -19,7 +15,7 @@ Before this skill, teams ran into two common failures:
 
 ---
 
-## What the Skill Actually Does
+## What the Skill actually does
 
 When you point an agent at Markdown files using [`SKILL.md`](../.agent/skills/audit-agent-readability/SKILL.md), it follows a repeatable 4-step playbook:
 
@@ -35,9 +31,3 @@ When you point an agent at Markdown files using [`SKILL.md`](../.agent/skills/au
    - **Never** deletes existing HTML comments (`<!-- ... -->`) unless explicitly asked.
    - **Never** rewrites sections that already satisfy Rules 1–4 (proven in [`valid-reference-trap.md`](../skill-output/valid-reference-trap.md), which stayed byte-for-byte identical).
 4. **Outputs a brief Audit Summary** listing which sections were updated and which rules were triggered.
-
----
-
-## Why This Pattern Works Well for Repeatable Doc Tasks
-
-For someone new to Agent Skills, this is the main takeaway: a `SKILL.md` turns a one-off prompt into a **predictable, testable tool**. Because the rules and guardrails are written down—and verified against both flawed docs and control traps ([`seeded-samples/`](../seeded-samples/) → [`skill-output/`](../skill-output/))—anyone on a team can run the skill on new Markdown documentation and get consistent, RAG-ready improvements without risking broken code examples or metadata.
