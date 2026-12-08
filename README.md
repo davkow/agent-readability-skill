@@ -30,14 +30,14 @@ To validate the skill objectively, I built a controlled 3-file test suite (`seed
 | **`valid-reference-trap.md`** (Control file & `"Recieved"` literal trap) | **Modified:** Stripped leading HTML comment block. | **Byte-for-Byte Identical (`diff -u` = 0):** Zero false positives; preserved `"Recieved"` and JSON strings. |
 
 ### Sample before-and-after transformation (`azure-tunnel-setup.md`)
-**Before (`clean-samples/azure-tunnel-setup.md`) — Context-orphaned & ambiguous pronoun:**
+**Before (`clean-samples/azure-tunnel-setup.md`) — context-orphaned & ambiguous pronoun:**
 ```markdown
 ## Verify connection status
 
 Run the following to check it. If the state returns `NotConnected`, reset the shared key on the remote peer.
 ```
 
-**After (`skill-output/azure-tunnel-setup.md`) — Self-contained for isolated RAG chunk retrieval:**
+**After (`skill-output/azure-tunnel-setup.md`) — self-contained for isolated RAG chunk retrieval:**
 ```markdown
 ## Verify connection status
 
