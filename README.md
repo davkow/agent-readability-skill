@@ -5,7 +5,7 @@ An open-standard Agent Skill ([agentskills.io](https://agentskills.io)) that aud
 ## Why this Skill exists
 Traditional documentation linters check grammar and human readability, missing structural patterns that cause AI agents to hallucinate or fail when retrieving isolated document chunks:
 1. **Context-orphaned chunks:** Critical warnings or environment variables at the top of a page aren't repeated inside `##` or `###` subsections.
-2. **Ambiguous cross-boundary p[ronouns:** Subsections starting with *"To configure this..."* or *"Run the following..."* lose their subject when split into vector chunks.
+2. **Ambiguous cross-boundary pronouns:** Subsections starting with *"To configure this..."* or *"Run the following..."* lose their subject when split into vector chunks.
 3. **UI-dependent & hidden content:** Visual cues (*"purple gear icon"*) and HTML `<details>` accordions hide critical limits from text-only scrapers.
 4. **Unlabeled & inline commands:** CLI commands buried in prose or untagged fenced code blocks prevent deterministic command extraction.
 
