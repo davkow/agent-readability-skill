@@ -23,7 +23,7 @@ To validate the skill objectively, I built a controlled 3-file test suite (`seed
 
 ### Verified results
 
-| Test Case | Baseline (No Skill + Hints) | `audit-agent-readability` (No Hints) |
+| Test case | Baseline (No Skill + hints) | `audit-agent-readability` (No hints) |
 | :--- | :--- | :--- |
 | **`azure-tunnel-setup.md`** (Orphaned `VpnGw2` SKU warning & `$RG_NAME`) | **Partial Fail:** Missed carrying the SKU warning into `## Verify connection status`. | **Pass:** Injected SKU warning and `$RG_NAME` context into every H2 chunk. |
 | **`log-analytics-ui.md`** (Visual UI cues, `<details>` tag, inline CLI, untagged JSON) | **Pass** (assisted by answer-key comments). | **Pass:** Flattened `<details>` into visible callouts, extracted CLI, and tagged `json` autonomously. |
